@@ -1,0 +1,28 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+dist/
+build/
+
+# === Node / Bun ===
+node_modules/
+frontend/.next/
+frontend/out/
+
+# === Build output ===
+static/*
+!static/.gitkeep
+
+# === IDE ===
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# === Environment ===
+.env
+.env.local
+.env.*.local
